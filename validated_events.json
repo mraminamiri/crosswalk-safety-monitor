@@ -1,0 +1,11 @@
+{
+  "verified_pedestrian_crossings": 1,
+  "crosswalk_occupancy_seconds": 8.6,
+  "confirmed_vehicle_encroachments": 0,
+  "confirmed_conflict_candidates": 0,
+  "validated_interval_seconds": [
+    50.8,
+    59.4
+  ],
+  "note": "Values were checked against the final demo clip."
+}
